@@ -29,19 +29,9 @@ Add this to your project by loading `hash_set.carp`.
 (use HashSet)
 ```
 
-## Usage
+## Examples
 
-```clojure
-(use HashSet)
-
-(let [s (HashSet.new)]
-  (do
-    (HashSet.insert! &s &@"apple")
-    (HashSet.insert! &s &@"banana")
-    (IO.println &(str (HashSet.contains? &s &@"apple"))) ; true
-    (HashSet.remove! &s &@"apple")
-    (IO.println &(str (HashSet.length &s))))) ; 1
-```
+See [examples.md](examples.md) for usage examples.
 
 ## Running Tests
 
